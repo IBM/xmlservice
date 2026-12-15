@@ -24,6 +24,8 @@ a collection of Open Source RPG modules that essentially allow your to access an
 assuming proper profile authority. Simply stated, XMLSERVICE accepts XML document containing actions/parameters 
 ``(<pgm>,<cmd>,<sh>,<sql>,etc.)``, performs requested operations on IBM i, then sends an XML document of results back to the client. This simple concept has become a powerful tool for scripting language clients on IBM i including Zend Server PHP Toolkit and PowerRuby Toolkit. However, PHP and Ruby are not unique to XMLSERVICE, XML is a universal protocol support by nearly every language, therefore nearly any language can use XMLSERVICE, and most any transport between client/server.
 
+For the supported ``<data type='...'/>`` values and their RPG, C, and SQL equivalents, see :doc:`data-types`.
+
 Installation
 ------------
 **Build requirements**

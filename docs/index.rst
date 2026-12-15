@@ -13,6 +13,7 @@ Welcome to XMLSERVICE's documentation!
 
    intro.rst
    functions.rst
+   data-types.rst
    generic-interface.rst
    examples.rst
    source-layout.rst
